@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="304" viewBox="0 0 900 304" role="img" aria-labelledby="t d">
+  <title id="t">Shrey Sharma — Minimal Bento</title>
+  <desc id="d">Identity, philosophy, current explorations, and official tool logos in a solid charcoal bento layout.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <!-- Row 1 Left: Identity (x=0, w=588, h=140) -->
+  <g>
+    <rect x="0.5" y="0.5" width="587" height="139" rx="12" fill="#141416" stroke="#26262B" />
+    <text x="28" y="34" class="mono" font-size="9.5" fill="#71717A">@gluon007</text>
+
+    <rect x="436" y="18" width="126" height="24" rx="12" fill="#1C1C20" stroke="#26262B" />
+    <circle cx="450" cy="30" r="3" fill="#22C55E" />
+    <text x="460" y="33.5" class="mono" font-size="8.8" fill="#F4F4F5">Open to collab</text>
+
+    <text x="28" y="80" class="sans" font-size="36" font-weight="700" fill="#F4F4F5" letter-spacing="-0.8">Shrey Sharma</text>
+    <text x="28" y="109" class="sans" font-size="13.5" fill="#A1A1AA">UI/UX Designer · Interfaces, systems &amp; prototyping</text>
+  </g>
+
+  <!-- Row 1 Right: Note / Philosophy (x=600, w=300, h=140) -->
+  <g transform="translate(600, 0)">
+    <rect x="0.5" y="0.5" width="299" height="139" rx="12" fill="#141416" stroke="#26262B" />
+    <g transform="translate(24, 24) scale(0.7500)" fill="none" stroke="#22C55E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" /> <path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z" /></g>
+    <text x="24" y="76" class="sans" font-size="19" font-weight="700" fill="#F4F4F5" letter-spacing="-0.3">Design is thinking</text>
+    <text x="24" y="100" class="sans" font-size="19" font-weight="700" fill="#22C55E" letter-spacing="-0.3">made visible.</text>
+    <text x="24" y="121" class="mono" font-size="8.4" fill="#71717A">Stay curious · Build meaningful</text>
+  </g>
+
+  <!-- Row 2 Left: Exploring (x=0, y=152, w=300, h=152) -->
+  <g transform="translate(0, 152)">
+    <rect x="0.5" y="0.5" width="299" height="151" rx="12" fill="#141416" stroke="#26262B" />
+    <text x="22" y="28" class="mono" font-size="8.8" font-weight="600" fill="#71717A" letter-spacing="1">EXPLORING</text>
+    <g transform="translate(22, 44)">
+      <rect x="0" y="0" width="124" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(10, 11) scale(0.5833)" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /></g>
+      <text x="30" y="22" class="sans" font-size="10.2" font-weight="500" fill="#F4F4F5">Dart &amp; Flutter</text>
+    </g>
+    <g transform="translate(154, 44)">
+      <rect x="0" y="0" width="124" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(10, 11) scale(0.5833)" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></g>
+      <text x="30" y="22" class="sans" font-size="10.2" font-weight="500" fill="#F4F4F5">Frontend</text>
+    </g>
+    <g transform="translate(22, 90)">
+      <rect x="0" y="0" width="124" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(10, 11) scale(0.5833)" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></g>
+      <text x="30" y="22" class="sans" font-size="10.2" font-weight="500" fill="#F4F4F5">AI Design</text>
+    </g>
+    <g transform="translate(154, 90)">
+      <rect x="0" y="0" width="124" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(10, 11) scale(0.5833)" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" /> <path d="m14 7 3 3" /> <path d="M5 6v4" /> <path d="M19 14v4" /> <path d="M10 2v2" /> <path d="M7 8H3" /> <path d="M21 16h-4" /> <path d="M11 3H9" /></g>
+      <text x="30" y="22" class="sans" font-size="10.2" font-weight="500" fill="#F4F4F5">Creative Dev</text>
+    </g>
+  </g>
+
+  <!-- Row 2 Right: Tools with official brand logos (x=312, y=152, w=588, h=152) -->
+  <g transform="translate(312, 152)">
+    <rect x="0.5" y="0.5" width="587" height="151" rx="12" fill="#141416" stroke="#26262B" />
+    <text x="24" y="26" class="mono" font-size="8.8" font-weight="600" fill="#71717A" letter-spacing="1">TOOLS</text>
+    <!-- figma -->
+    <g transform="translate(24, 36)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.1719)"><path fill="#0acf83" d="M45.5 129c11.9 0 21.5-9.6 21.5-21.5V86H45.5C33.6 86 24 95.6 24 107.5S33.6 129 45.5 129zm0 0"/><path fill="#a259ff" d="M24 64.5C24 52.6 33.6 43 45.5 43H67v43H45.5C33.6 86 24 76.4 24 64.5zm0 0"/><path fill="#f24e1e" d="M24 21.5C24 9.6 33.6 0 45.5 0H67v43H45.5C33.6 43 24 33.4 24 21.5zm0 0"/><path fill="#ff7262" d="M67 0h21.5C100.4 0 110 9.6 110 21.5S100.4 43 88.5 43H67zm0 0"/><path fill="#1abcfe" d="M110 64.5c0 11.9-9.6 21.5-21.5 21.5S67 76.4 67 64.5 76.6 43 88.5 43 110 52.6 110 64.5zm0 0"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">Figma</text>
+    </g>
+    <!-- html5 -->
+    <g transform="translate(100, 36)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.1719)"><path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"/><path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"/><path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"/><path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">HTML5</text>
+    </g>
+    <!-- css3 -->
+    <g transform="translate(176, 36)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.1719)"><path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"/><path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"/><path fill="#fff" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114h-30.95V51.429z"/><path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z"/><path fill="#fff" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"/><path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711h16.447z"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">CSS3</text>
+    </g>
+    <!-- js -->
+    <g transform="translate(252, 36)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.1719)"><path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z"/><path fill="#323330" d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.678 3.938 2.237 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949-4.688 2.713-4.688 2.713-9.508 5.485 1.143 2.499 2.344 3.63 4.26 5.795 9.068 9.198 31.76 8.746 35.83-5.176.165-.478 1.261-3.666.38-8.581zM69.462 58.943H57.753l-.048 30.272c0 6.438.333 12.34-.714 14.149-1.713 3.558-6.152 3.117-8.175 2.427-2.059-1.012-3.106-2.451-4.319-4.485-.333-.584-.583-1.036-.667-1.071l-9.52 5.83c1.583 3.249 3.915 6.069 6.902 7.901 4.462 2.678 10.459 3.499 16.731 2.059 4.082-1.189 7.604-3.652 9.448-7.401 2.666-4.915 2.094-10.864 2.07-17.444.06-10.735.001-21.468.001-32.237z"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">JS</text>
+    </g>
+    <!-- dart -->
+    <g transform="translate(404, 36)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.1719)"><path fill="#00c4b3" d="M35.2 34.9l-8.3-8.3v59.7l.1 2.8c0 1.3.2 2.8.7 4.3l65.6 23.1 16.3-7.2-74.4-74.4z"/><path d="M27.7 93.4zm81.9 15.9l-16.3 7.2-65.4-23.1c1.3 4.8 4 10.1 7 13.2l21.3 21.2 47.6.1 5.8-18.6z" fill="#22d3c5"/><path fill="#0075c9" d="M1.7 65.1C-.4 67.3.7 72 4 75.5l14.7 14.8 9.2 3.3c-.3-1.5-.7-3-.7-4.3l-.1-2.8-.2-59.8m82.7 82.6l7.2-16.4-23-65.6c-1.5-.3-3-.6-4.3-.7l-2.9-.1-59.6.1"/><path d="M93.6 27.3c.2 0 .2 0 0 0 .2 0 .2 0 0 0zm16 82l17.7-5.8V54.8l-20.4-20.5c-3-3-8.3-5.8-13.2-7l23.1 65.6" fill="#00a8e1"/><path fill="#00c4b3" d="M90.5 18.2L75.7 3.5c-3.4-3.4-8-4.4-10.4-2.3L26.9 26.6h59.5l2.9.1c1.3 0 2.8.2 4.3.7l-3.1-9.2z"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">Dart</text>
+    </g>
+    <!-- flutter -->
+    <g transform="translate(480, 36)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.1719)"><g fill="#3FB6D3"><path d="M12.3 64.2L76.3 0h39.4L32.1 83.6zM76.3 128h39.4L81.6 93.9l34.1-34.8H76.3L42.2 93.5z"/></g><path fill="#27AACD" d="M81.6 93.9l-20-20-19.4 19.6 19.4 19.6z"/><path fill="#19599A" d="M115.7 128L81.6 93.9l-20 19.2L76.3 128z"/><linearGradient id="bt_flt_flutter-original-a" gradientUnits="userSpaceOnUse" x1="59.365" y1="116.36" x2="86.825" y2="99.399"><stop offset="0" stop-color="#1b4e94"/><stop offset=".63" stop-color="#1a5497"/><stop offset="1" stop-color="#195a9b"/></linearGradient><path fill="url(#bt_flt_flutter-original-a)" d="M61.6 113.1l30.8-8.4-10.8-10.8z"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">Flutter</text>
+    </g>
+    <!-- vsc -->
+    <g transform="translate(328, 36)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.1719)"><mask id="bt_vsc_a" width="128" height="128" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#fff" fill-rule="evenodd" d="M90.767 127.126a7.968 7.968 0 0 0 6.35-.244l26.353-12.681a8 8 0 0 0 4.53-7.209V21.009a8 8 0 0 0-4.53-7.21L97.117 1.12a7.97 7.97 0 0 0-9.093 1.548l-50.45 46.026L15.6 32.013a5.328 5.328 0 0 0-6.807.302l-7.048 6.411a5.335 5.335 0 0 0-.006 7.888L20.796 64 1.74 81.387a5.336 5.336 0 0 0 .006 7.887l7.048 6.411a5.327 5.327 0 0 0 6.807.303l21.974-16.68 50.45 46.025a7.96 7.96 0 0 0 2.743 1.793Zm5.252-92.183L57.74 64l38.28 29.058V34.943Z" clip-rule="evenodd"/></mask><g mask="url(#bt_vsc_a)"><path fill="#0065A9" d="M123.471 13.82 97.097 1.12A7.973 7.973 0 0 0 88 2.668L1.662 81.387a5.333 5.333 0 0 0 .006 7.887l7.052 6.411a5.333 5.333 0 0 0 6.811.303l103.971-78.875c3.488-2.646 8.498-.158 8.498 4.22v-.306a8.001 8.001 0 0 0-4.529-7.208Z"/><g filter="url(#bt_vsc_b)"><path fill="#007ACC" d="m123.471 114.181-26.374 12.698A7.973 7.973 0 0 1 88 125.333L1.662 46.613a5.333 5.333 0 0 1 .006-7.887l7.052-6.411a5.333 5.333 0 0 1 6.811-.303l103.971 78.874c3.488 2.647 8.498.159 8.498-4.219v.306a8.001 8.001 0 0 1-4.529 7.208Z"/></g><g filter="url(#bt_vsc_c)"><path fill="#1F9CF0" d="M97.098 126.882A7.977 7.977 0 0 1 88 125.333c2.952 2.952 8 .861 8-3.314V5.98c0-4.175-5.048-6.266-8-3.313a7.977 7.977 0 0 1 9.098-1.549L123.467 13.8A8 8 0 0 1 128 21.01v85.982a8 8 0 0 1-4.533 7.21l-26.369 12.681Z"/></g><path fill="url(#bt_vsc_d)" fill-rule="evenodd" d="M90.69 127.126a7.968 7.968 0 0 0 6.349-.244l26.353-12.681a8 8 0 0 0 4.53-7.21V21.009a8 8 0 0 0-4.53-7.21L97.039 1.12a7.97 7.97 0 0 0-9.093 1.548l-50.45 46.026-21.974-16.68a5.328 5.328 0 0 0-6.807.302l-7.048 6.411a5.336 5.336 0 0 0-.006 7.888L20.718 64 1.662 81.386a5.335 5.335 0 0 0 .006 7.888l7.048 6.411a5.328 5.328 0 0 0 6.807.303l21.975-16.681 50.45 46.026a7.959 7.959 0 0 0 2.742 1.793Zm5.252-92.184L57.662 64l38.28 29.057V34.943Z" clip-rule="evenodd" opacity="0.25" style="mix-blend-mode:overlay"/></g><defs><filter id="bt_vsc_b" width="144.744" height="113.408" x="-8.41115" y="22.5944" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/><feOffset/><feGaussianBlur stdDeviation="4.16667"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/><feBlend in2="BackgroundImageFix" mode="overlay" result="effect1_dropShadow_1_36"/><feBlend in="SourceGraphic" in2="effect1_dropShadow_1_36" result="shape"/></filter><filter id="bt_vsc_c" width="56.6667" height="144.007" x="79.6667" y="-8.0035" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/><feOffset/><feGaussianBlur stdDeviation="4.16667"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/><feBlend in2="BackgroundImageFix" mode="overlay" result="effect1_dropShadow_1_36"/><feBlend in="SourceGraphic" in2="effect1_dropShadow_1_36" result="shape"/></filter><linearGradient id="bt_vsc_d" x1="63.9222" x2="63.9222" y1="0.329902" y2="127.67" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">VS Code</text>
+    </g>
+    <!-- git -->
+    <g transform="translate(24, 93)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.1719)"><path fill="#F34F29" d="M124.737 58.378L69.621 3.264c-3.172-3.174-8.32-3.174-11.497 0L46.68 14.71l14.518 14.518c3.375-1.139 7.243-.375 9.932 2.314 2.703 2.706 3.461 6.607 2.294 9.993l13.992 13.993c3.385-1.167 7.292-.413 9.994 2.295 3.78 3.777 3.78 9.9 0 13.679a9.673 9.673 0 01-13.683 0 9.677 9.677 0 01-2.105-10.521L68.574 47.933l-.002 34.341a9.708 9.708 0 012.559 1.828c3.778 3.777 3.778 9.898 0 13.683-3.779 3.777-9.904 3.777-13.679 0-3.778-3.784-3.778-9.905 0-13.683a9.65 9.65 0 013.167-2.11V47.333a9.581 9.581 0 01-3.167-2.111c-2.862-2.86-3.551-7.06-2.083-10.576L41.056 20.333 3.264 58.123a8.133 8.133 0 000 11.5l55.117 55.114c3.174 3.174 8.32 3.174 11.499 0l54.858-54.858a8.135 8.135 0 00-.001-11.501z"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">Git</text>
+    </g>
+    <!-- github -->
+    <g transform="translate(100, 93)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.9167)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#F4F4F5"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">GitHub</text>
+    </g>
+    <!-- notion -->
+    <g transform="translate(176, 93)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#1C1C20" stroke="#26262B" />
+      <g transform="translate(7, 7) scale(0.9167)"><path d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.139c-.093-.514.28-.887.747-.933zM1.936 1.035l13.31-.98c1.634-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.934.653.934 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.047-1.448-.093-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.447-1.632z" fill="#F4F4F5"/></g>
+      <text x="18" y="49" text-anchor="middle" class="sans" font-size="8.6" fill="#A1A1AA">Notion</text>
+    </g>
+  </g>
+</svg>
